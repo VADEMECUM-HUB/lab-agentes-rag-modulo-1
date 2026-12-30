@@ -1,0 +1,3 @@
+Formas de pago y facturas
+
+Aceptamos tarjeta de crédito o débito, transferencia bancaria y pago aplazado en tres cuotas sin intereses para compras de más de cien euros. El pago con tarjeta se procesa en una pasarela segura y nunca guardamos el número completo de tu tarjeta. Si eliges transferencia, el pedido se reserva durante tres días y se cancela si no recibimos el pago. La factura se envía por correo electrónico al confirmar el pedido; si necesitas que lleve los datos fiscales de tu empresa, indícalos antes de pagar, porque después no se pueden modificar. Para pagos aplazados, las cuotas se cobran cada treinta días.

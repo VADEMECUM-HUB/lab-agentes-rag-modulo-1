@@ -1,0 +1,2 @@
+# Este laboratorio no necesita instalar nada: solo usa la biblioteca estándar de Python 3.10 o más.
+# Si más adelante cambias los embeddings simulados por un modelo de verdad, añade aquí su biblioteca.

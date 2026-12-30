@@ -1,0 +1,17 @@
+{
+  "name": "Laboratorio: RAG, trocear, vectorizar y recuperar",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "python --version && echo 'Listo. Prueba con: python -m unittest discover -s tests -v'",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"],
+      "settings": {
+        "python.testing.unittestEnabled": true,
+        "python.testing.unittestArgs": ["-v", "-s", "./tests", "-p", "test_*.py"]
+      }
+    },
+    "codespaces": {
+      "openFiles": ["ENUNCIADO.md", "src/rag.py"]
+    }
+  }
+}

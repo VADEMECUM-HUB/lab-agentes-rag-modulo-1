@@ -1,0 +1,10 @@
+[
+  { "pregunta": "¿Cuántos años de garantía tiene un producto nuevo?", "origen": "garantia.txt" },
+  { "pregunta": "¿En cuántos días puedo devolver una compra online?", "origen": "devoluciones.txt" },
+  { "pregunta": "¿Cuánto cuesta el envío de un pedido pequeño?", "origen": "envios.txt" },
+  { "pregunta": "¿Puedo pagar en cuotas sin intereses?", "origen": "pagos.txt" },
+  { "pregunta": "¿Cómo puedo pedir que borren mis datos personales?", "origen": "privacidad.txt" },
+  { "pregunta": "¿A qué hora abre la tienda los sábados?", "origen": "horarios.txt" },
+  { "pregunta": "¿Cuánto tarda la reparación de un producto sin garantía?", "origen": "reparaciones.txt" },
+  { "pregunta": "¿Qué hago si quiero poner una queja?", "origen": "reclamaciones.txt" }
+]
